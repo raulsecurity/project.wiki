@@ -1,0 +1,1 @@
+Sou estudante de Engenharia da Computação e aluno do Certified Tech Developer pela Digital House, migrando da área de Manutenção Industrial para o mundo da Tecnologia e Desenvolvimento Web|Mobile. Curiosidade e vontade de aprender é o meu combustível nessa nova jornada.
